@@ -2,6 +2,16 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## v0.2.3 - 2026-12-30
+#### Bug Fixes
+- (**deps**) update renovatebot/github-action to v46.3.13 (#7) - (3f34bb8) - merplerps, *Claude Opus 5.5*, *Jacob Alheid*
+#### Documentation
+- (**agents**) say Dependabot PRs need common-repo apply before merge - (9d90955) - Michael Erps, *Claude Opus 5.5*
+#### Continuous Integration
+- (**dependabot**) bump GitHub Actions in the shipped src/ workflows - (e0bf25f) - Michael Erps, *Claude Opus 5.5*
+
+- - -
+
 ## v0.2.2 - 2026-11-04
 #### Bug Fixes
 - (**deps**) default the common-repo CLI to v0.38.4 - (c144820) - Devin AI, *Devin AI*
